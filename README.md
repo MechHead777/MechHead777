@@ -31,11 +31,11 @@ Rebuilt daily by a GitHub Action that reads the cluster repo, not the cluster.
 | | |
 |---|---|
 | Flux | `v2.10.0` |
-| Last infrastructure change | 2026-11-01 (32 days ago) |
+| Last infrastructure change | 2026-11-01 (33 days ago) |
 | Renovate dependency PRs | none open, 0 merged in the last 30 days |
 | Apps under GitOps | 2 |
 
-<sub>Updated 2026-12-04 14:42 UTC</sub>
+<sub>Updated 2026-12-05 15:30 UTC</sub>
 <!-- LIVE:END -->
 
 ## Projects
