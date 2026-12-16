@@ -35,7 +35,7 @@ Rebuilt daily by a GitHub Action that reads the cluster repo, not the cluster.
 | Renovate dependency PRs | none open, 0 merged in the last 30 days |
 | Apps under GitOps | 2 |
 
-<sub>Updated 2026-12-16 02:13 UTC</sub>
+<sub>Updated 2026-12-16 17:05 UTC</sub>
 <!-- LIVE:END -->
 
 ## Projects
